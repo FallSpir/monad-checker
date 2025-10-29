@@ -1,0 +1,5 @@
+echo "node_modules/" > .gitignore
+echo "private_keys.txt" >> .gitignore
+echo "monad_eligible_*.txt" >> .gitignore
+echo ".env" >> .gitignore
+echo "*.log" >> .gitignore
